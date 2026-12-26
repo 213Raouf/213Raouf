@@ -36,21 +36,21 @@
 <br><sub>Python · FastAPI · PaddleOCR · Qwen3-VL · Ollama · <a href="https://github.com/amine2125/DayOne-Claudinho">code</a></sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/pentest.gif" width="100%" alt="Pentest AI">
+<a href="https://github.com/213Raouf/pentestassistant"><img src="assets/pentest.gif" width="100%" alt="Pentest AI"></a>
 <br>Agentic pentests move fast and it is easy to lose track. The AI logs each finding into a structured, live attack map.
-<br><sub>Claude Code · MCP · Python · React · private repo</sub>
+<br><sub>Claude Code · MCP · Python · React · <a href="https://github.com/213Raouf/pentestassistant">code</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/deepcut.gif" width="100%" alt="Deepcut">
+<a href="https://github.com/213Raouf/deepcut"><img src="assets/deepcut.gif" width="100%" alt="Deepcut"></a>
 <br>A side project for fun: a real-time multiplayer blind test built from the players' own playlists, for 1 to 8 players.
-<br><sub>Next.js · Socket.IO · Redis · PostgreSQL · private repo</sub>
+<br><sub>Next.js · Socket.IO · Redis · PostgreSQL · <a href="https://github.com/213Raouf/deepcut">code</a></sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/newsbot.gif" width="100%" alt="Stock News Bot">
+<a href="https://github.com/213Raouf/3asslabourse"><img src="assets/newsbot.gif" width="100%" alt="Stock News Bot"></a>
 <br>Scrapes official newswires and release pages, scores market catalysts and sends Discord alerts. The decision stays with a human.
-<br><sub>Python · SQLite · Discord · private repo</sub>
+<br><sub>Python · SQLite · Discord · <a href="https://github.com/213Raouf/3asslabourse">code</a></sub>
 </td>
 </tr>
 </table>
