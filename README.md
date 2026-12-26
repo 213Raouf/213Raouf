@@ -25,7 +25,7 @@
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/213Raouf/scan-n-goal-showcase"><img src="assets/scan.gif" width="100%" alt="SCAN N GOAL"></a>
-<br>3D game that trains young footballers to scan before the ball arrives, using real match data, plus a computer-vision pipeline for match video.
+<br>3D football decision game: you play one player, read the match around you and choose in one touch. Built on real match data, plus a computer-vision pipeline for match video.
 <br><sub>TypeScript · three.js · Python · OpenCV · <a href="https://github.com/213Raouf/scan-n-goal-showcase">showcase</a></sub>
 </td>
 </tr>
